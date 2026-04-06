@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.finance_dashboard.db
+finance_dashboard.db
+.pytest_cache/
+.env
